@@ -6,7 +6,7 @@ header:
   teaser: /assets/images/2026/10/a2a-push.png
 ---
 
-*This article follows* [*Langstrata: A blueprint for deploying LangGraph with dual-agent servers*](/langstrata-a-blueprint-for-deploying-langgraph-with-dual-agent-servers/)*, published 9 September 2026.*
+*This article follows* [*Langstrata: A blueprint for deploying LangGraph with dual-agent servers*]({{ site.baseurl }}/langstrata-a-blueprint-for-deploying-langgraph-with-dual-agent-servers/)*, published 9 September 2026.*
 
 *Readers who prefer to follow along in code will find hands-on tutorials in the* [*Langstrata README*](https://github.com/stokomax/langstrata#labs)*. Four progressive labs run from a single development server to a self-hosted Docker Compose stack. Lab 3 demonstrates the completion notifier described here, using* `just a2a-demo`.
 
@@ -34,7 +34,7 @@ The supervisor is therefore left to poll the worker's Agent Server for status. T
 
 The original plan filled that gap with a standalone MCP server. A simpler arrangement proved possible. A LangGraph Agent Server can host a [custom web application](https://docs.langchain.com/langsmith/custom-routes) in its own process and on its own port, so the A2A receiver is mounted directly on the supervisor's Agent Server. Its webhook routes sit beside those of the built-in A2A server without colliding: the built-in A2A server handles inbound A2A requests, and the A2A receiver handles completion notices.
 
-![](/assets/images/2026/10/image.png)
+![]({{ site.baseurl }}/assets/images/2026/10/image.png)
 
 The supervisor dispatches work with a push configuration attached. When the worker's run ends, its emitter posts the completion notice to the A2A receiver, which shares the supervisor's Agent Server with the built-in A2A server.
 

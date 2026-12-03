@@ -10,7 +10,7 @@ Establishing a blueprint for how Langchain/Langgraph multi-agents are implemente
 
 I propose a novel dual-agent server pattern consisting of a supervisor server and one or more subagent servers. The supervisor server hosts a dedicated deep agent. A second and additional agent servers host the subagents.
 
-![](/assets/images/2026/09/split-agent-server.png)
+![]({{ site.baseurl }}/assets/images/2026/09/split-agent-server.png)
 
 Support for structured responses and asynchronous agents are essential to the design. The former improves supervisor orchestration of subagents and the latter simplifies scalability.
 
@@ -40,13 +40,13 @@ The asynchronous agent requirement is a design mandate rather than a technical r
 
 For self-hosted deployments, the Redis server and PostgreSQL server can be shared between agent servers. Adding a new agent server is a matter of adding a service to your compose file and assigning it a non-overlapping port. Multiple `langgraph dev` servers can be launched for prototyping without a full Postgres and Redis stack.
 
-![](/assets/images/2026/09/shared-network.png)
+![]({{ site.baseurl }}/assets/images/2026/09/shared-network.png)
 
 *Self-hosted Langgraph Servers*
 
 By adopting the [Langstrata](https://github.com/stokomax/langstrata) blueprint you can scale agent experiments without wrestling with Langchain infrastructure. The architecture accommodates more agents, more complex subagent designs, and heavier workloads without requiring structural changes to the deployment.
 
-[![CTA Image](/assets/images/2026/09/fin_logo_v2-1.png)](https://github.com/stokomax/langstrata)
+[![CTA Image]({{ site.baseurl }}/assets/images/2026/09/fin_logo_v2-1.png)](https://github.com/stokomax/langstrata)
 
 Clone the [langstrata](https://github.com/stokomax/langstrata) repo and run the examples.
 

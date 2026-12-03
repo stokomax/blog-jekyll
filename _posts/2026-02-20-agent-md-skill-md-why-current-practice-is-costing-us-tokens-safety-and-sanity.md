@@ -77,17 +77,17 @@ cagent run blogwatcher.yaml
 
 The cagent TUI listed all discovered skills in the Settings section (Ctrl-k). Use the down-arrow to scroll past the *Settings:*
 
-![](/assets/images/2026/02/cagent-tui-settings.png)
+![]({{ site.baseurl }}/assets/images/2026/02/cagent-tui-settings.png)
 
 *Ctrl-k View*
 
 Docker cagent only displayed blogwatcher after removing all the openclaw metadata and only listed the blogwatcher instance copied to ~/.agents/skill. It was blind to the copy stored in the project directory.
 
-![](/assets/images/2026/02/cagent-tui-skills-list.png)
+![]({{ site.baseurl }}/assets/images/2026/02/cagent-tui-skills-list.png)
 
 When I invoke *pi* and list the discovered skills the output is as follows:
 
-![](/assets/images/2026/02/pi-skills-list.png)
+![]({{ site.baseurl }}/assets/images/2026/02/pi-skills-list.png)
 
 It discovered the multiple copies.
 

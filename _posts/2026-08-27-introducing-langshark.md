@@ -12,7 +12,7 @@ It led me to create Langshark, a local-first TUI for monitoring Langchain runtim
 
 The default view for Langshark displays the status of all the available threads. Select a thread using the up/down arrow keys. The details about the selected thread are displayed in the lower pane.
 
-![](/assets/images/2026/08/langshark-thread-list.png)
+![]({{ site.baseurl }}/assets/images/2026/08/langshark-thread-list.png)
 
 Langshark is not intended to replace Langchain's cloud-based LangSmith but serve as a instructional bridge for learning and debugging Langchain agents. Where many Langchain tutorials start in the cloud, I am, for better or worse, stubborn about starting locally and staying local for as long as possible. You can call me old-school for wanting to troubleshoot standing up an agent server with minimal infrastructure rather than relying solely on cloud-based tools. I wanted a raw and unfiltered view of what was occurring. That was my motivation for developing a tool that is both informational and instructional.
 
@@ -34,7 +34,7 @@ Langchain's runtime switches threads only upon a running thread pausing for user
 
 Every rescheduling of a thread is captured in a step, to use Langchain parlance. Langshark supports inspecting the contents of each step within a thread's life as shown below:
 
-![](/assets/images/2026/08/langshark-checkpoint.png)
+![]({{ site.baseurl }}/assets/images/2026/08/langshark-checkpoint.png)
 
 A complex or poorly designed, non-converging, multi-agent deployment can exceed a hundred steps per thread. Whether this occurrence is categorized as an error or intended execution outcome is an engineering decision. This is why Langshark provides this level of agent visibility. By inspecting thread metadata and step data you get an unfiltered view of what a Langchain agent is doing in real-time.
 

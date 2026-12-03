@@ -14,15 +14,15 @@ I asked Cline to create an Obsidian template where I can enter daily notes that 
 
 The agent instructed me to create these Obsidian notes which contain task and observation summary queries. The queries pull the tasks and observation entries from my Daily Notes files.
 
-![](/assets/images/2026/02/image.png)
+![]({{ site.baseurl }}/assets/images/2026/02/image.png)
 
 Here is what the Project Dashboard - AI Explore note displays:
 
-![](/assets/images/2026/02/image-1.png)
+![]({{ site.baseurl }}/assets/images/2026/02/image-1.png)
 
 What the agent overlooked is a restriction associated with the Tasks plugin. The task plugin supports two type of queries but not concurrently. You have to configure the query type for either Task's built-in queries or Dataview formatted queries.
 
-![](/assets/images/2026/02/image-2.png)
+![]({{ site.baseurl }}/assets/images/2026/02/image-2.png)
 
 I am doing the Human-in-the-Loop (HIL) thing now, to correct the queries.
 
@@ -150,7 +150,7 @@ I am going to manage my skills files as much as possible with Vercel Labs *skill
 
 Cline does detect skills if they're installed in *~/.agents/skills*. Running *cline config* confirms this behavior:
 
-![](/assets/images/2026/02/cline-config-skills.png)
+![]({{ site.baseurl }}/assets/images/2026/02/cline-config-skills.png)
 
 Once the *find-skills* skill is installed, referencing its use in a *cline* prompt will produce list of candidate skills to install and explore.
 
@@ -162,7 +162,7 @@ As with many new AI tools, the agent provisioning has its own section in the doc
 
 You may have noticed that Cline is not included in the list of agents. To solve that you add the following to the *cline\_mcp\_settings.json* file. The file is located automatically for you when clicking the Configure MCP Servers button:
 
-![](/assets/images/2026/02/image-3.png)
+![]({{ site.baseurl }}/assets/images/2026/02/image-3.png)
 
 Then paste the following to overwrite the existing configuration, if any, with simply the Docker MCP Gateway server. I'll talk about about the Docker MCP Gateway server in a separate blog.
 

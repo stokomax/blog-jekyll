@@ -6,7 +6,7 @@ header:
   teaser: /assets/images/2026/04/DeepResearchChunk.png
 ---
 
-![](/assets/images/2026/04/image.png)
+![]({{ site.baseurl }}/assets/images/2026/04/image.png)
 
 Obsidian has always been my go to tool for capturing notes and doing research. The management of tags, links and content formatting was something I simply endured. Then came along MCPVault. A MCP server that integrates one or more of my Obsidian vaults with an AI agent.
 
@@ -34,7 +34,7 @@ I am running Claude Desktop on Windows 11 and encountered a few installation qui
 2. Then, navigate to the bottom of the left side of the Settings page and select **Developer**.
 3. Click the **Edit Config** button near the top of Developer page. A Windows dialog box will open and the "claude\_desktop\_config" file will be automatically selected. Before taking any action take note of the file path.
 
-![](/assets/images/2026/04/image-1.png)
+![]({{ site.baseurl }}/assets/images/2026/04/image-1.png)
 
 ### Problem 2: Getting the pathname syntax correct and command syntax.
 
@@ -67,20 +67,20 @@ The *command s*tring requires a combination of backward slashes and backward sla
 1. Navigate to the Windows systems tray and select the chevron icon to view the available systems applications. Right-click on the Claude icon and select Quit. Simply exiting Claude desktop does not force the reloading of the JSON configuration file.
 2. Launch Claude and navigate back to the Claude Settings. Select the Developer option. The MCP server should be shown similar to below:
 
-![](/assets/images/2026/04/claude-obsidian-mcp-view-1.png)
+![]({{ site.baseurl }}/assets/images/2026/04/claude-obsidian-mcp-view-1.png)
 
 ### Problem 3: Installing the skills file.
 
 Claude Desktop requires Skill files be archived to a Zip file and uploaded. And, yes, you need these Skills files. Once the skill files are uploaded, the skills will be listed as shown below:
 
-![](/assets/images/2026/04/Claude-obsidian-skills-view.png)
+![]({{ site.baseurl }}/assets/images/2026/04/Claude-obsidian-skills-view.png)
 
 1. You can download the skills using the command: *npx skills add bitbonsai/mcpvault.* Having prior experience with [skills.sh](https://skills.sh/) will help in managing where the files are installed. Alternatively use the provided Zip file.
 2. Download the Zip file then upload it as shown below.
 
-[mcpvault-skills.zip](/assets/files/2026/04/mcpvault-skills.zip) (11 KB)
+[mcpvault-skills.zip]({{ site.baseurl }}/assets/files/2026/04/mcpvault-skills.zip) (11 KB)
 
-![](/assets/images/2026/04/image-4.png)
+![]({{ site.baseurl }}/assets/images/2026/04/image-4.png)
 
 *How to upload a skills file.*
 
