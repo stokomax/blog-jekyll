@@ -2,6 +2,7 @@
 title: "Seeking AI"
 date: 2026-02-09 18:58:42 +0000
 header:
+  image: /assets/images/2026/02/craiyon_153733_ballon_rising_out_of_a_house_on_fire-2.png
   teaser: /assets/images/2026/02/craiyon_153733_ballon_rising_out_of_a_house_on_fire-2.png
 ---
 

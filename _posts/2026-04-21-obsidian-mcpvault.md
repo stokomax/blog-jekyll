@@ -2,6 +2,7 @@
 title: "Obsidian + MCPVault"
 date: 2026-04-21 22:21:31 +0000
 header:
+  image: /assets/images/2026/04/DeepResearchChunk.png
   teaser: /assets/images/2026/04/DeepResearchChunk.png
 ---
 

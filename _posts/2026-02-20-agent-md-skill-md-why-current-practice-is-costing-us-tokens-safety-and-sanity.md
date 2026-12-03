@@ -2,6 +2,7 @@
 title: "“Agent.md & Skill.md: Why current practice is costing us tokens, safety, and sanity”"
 date: 2026-02-20 23:20:32 +0000
 header:
+  image: /assets/images/2026/02/pexels-negativespace-97077.jpg
   teaser: /assets/images/2026/02/pexels-negativespace-97077.jpg
 ---
 

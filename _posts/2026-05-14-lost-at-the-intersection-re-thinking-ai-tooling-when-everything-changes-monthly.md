@@ -2,6 +2,7 @@
 title: "Lost at the Intersection: Re-Thinking AI Tooling When Everything Changes Monthly"
 date: 2026-05-14 18:54:45 +0000
 header:
+  image: /assets/images/2026/05/rotary.png
   teaser: /assets/images/2026/05/rotary.png
 ---
 

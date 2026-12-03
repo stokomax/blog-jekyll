@@ -2,6 +2,7 @@
 title: "Designing My AI Stack"
 date: 2026-02-09 20:39:07 +0000
 header:
+  image: /assets/images/2026/02/economist.jpg
   teaser: /assets/images/2026/02/economist.jpg
 ---
 

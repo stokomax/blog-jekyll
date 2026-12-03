@@ -2,6 +2,7 @@
 title: "Closing the Push Gap: A2A Completion Notifications Across LangGraph Agent Servers"
 date: 2026-10-06 23:45:34 +0000
 header:
+  image: /assets/images/2026/10/a2a-push.png
   teaser: /assets/images/2026/10/a2a-push.png
 ---
 

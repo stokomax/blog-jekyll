@@ -3,6 +3,7 @@ title: "Docker MCP Gateway (coming soon)"
 date: 2026-02-05 15:44:36 +0000
 tags: [news]
 header:
+  image: /assets/images/2026/02/docker-mcp-image.jpg
   teaser: /assets/images/2026/02/docker-mcp-image.jpg
 ---
 

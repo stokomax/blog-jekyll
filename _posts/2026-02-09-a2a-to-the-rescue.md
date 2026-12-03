@@ -2,6 +2,7 @@
 title: "A2A to the Rescue"
 date: 2026-02-09 21:41:44 +0000
 header:
+  image: /assets/images/2026/02/mit_vibe_coding.png
   teaser: /assets/images/2026/02/mit_vibe_coding.png
 ---
 

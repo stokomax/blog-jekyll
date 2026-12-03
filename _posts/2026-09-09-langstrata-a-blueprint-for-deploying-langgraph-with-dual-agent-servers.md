@@ -2,6 +2,7 @@
 title: "Langstrata - A blueprint for deploying Langgraph with dual-agent servers"
 date: 2026-09-09 18:10:47 +0000
 header:
+  image: /assets/images/2026/09/fin_logo_v2.png
   teaser: /assets/images/2026/09/fin_logo_v2.png
 ---
 

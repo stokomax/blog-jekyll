@@ -2,6 +2,7 @@
 title: "Introducing Langshark"
 date: 2026-08-27 17:53:43 +0000
 header:
+  image: /assets/images/2026/08/langshark-logo-fin-1.png
   teaser: /assets/images/2026/08/langshark-logo-fin-1.png
 ---
 

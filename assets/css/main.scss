@@ -1,0 +1,21 @@
+---
+# Front matter (the dashes) is required so Jekyll processes this file.
+---
+
+@charset "utf-8";
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
+@import "minimal-mistakes"; // theme
+
+/* Site overrides ========================================================== */
+
+// Keep post hero images from dominating the page: cap the height, never
+// upscale, and centre them. Wide logos shrink to fit instead of cropping.
+.page__hero-image {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 260px;
+  margin: 0 auto;
+  object-fit: contain;
+}
