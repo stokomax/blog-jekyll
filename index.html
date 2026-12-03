@@ -1,7 +1,22 @@
 ---
-# You don't need to edit this file, it's empty on purpose.
-# Edit theme's home layout instead if you wanna make some changes
-# See: https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-layout: home
-author_profile: true
+layout: splash
+title: "Martin's Blog"
+permalink: /
+excerpt: "AI agents, LangGraph, A2A and MCP tooling, and the practical details of building with them."
+header:
+  overlay_color: "#2b5974"
+  actions:
+    - label: "All posts"
+      url: "/posts/"
+    - label: "About"
+      url: "/about/"
+author_profile: false
 ---
+
+<h2 class="archive__subtitle">Recent posts</h2>
+
+<div class="entries-grid">
+  {% for post in site.posts limit:8 %}
+    {% include archive-single.html type="grid" %}
+  {% endfor %}
+</div>
